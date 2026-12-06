@@ -10,7 +10,7 @@
   ],
   "games": [
     {"id":1,"date":"2026-11-09","players":["Orhan","Altay","Lara","Aslı"],"minutes":[330,180,120,100]},
-    {"id":2,"date":"2026-11-10","players":["Lara","Coşkun","Aslı","Altay"],"minutes":[360,326,300,210]},
+    {"id":2,"date":"2026-11-10","players":["Lara","Aslı","Altay"],"minutes":[360,300,210]},
     {"id":3,"date":"2026-11-11","players":["Lara","Orhan","Coşkun","Altay","Aslı"],"minutes":[500,270,150,140,130]},
     {"id":4,"date":"2026-11-12","players":["Coşkun","Aslı","Orhan","Altay"],"minutes":[210,200,120,60]},
     {"id":5,"date":"2026-11-13","players":["Orhan","Altay","Aslı","Lara","Coşkun"],"minutes":[380,310,300,240,70]},
@@ -78,6 +78,7 @@
     {"at":"2026-12-06T15:00:17.371Z","action":"add","id":24,"after":{"date":"2026-11-30","players":["Orhan"],"minutes":[1]}},
     {"at":"2026-12-06T15:00:42.418Z","action":"add","id":25,"after":{"date":"2026-12-01","players":["Orhan"],"minutes":[1]}},
     {"at":"2026-12-06T15:00:59.643Z","action":"add","id":26,"after":{"date":"2026-12-02","players":["Aslı"],"minutes":[1]}},
-    {"at":"2026-12-06T15:01:14.581Z","action":"add","id":27,"after":{"date":"2026-12-05","players":["Lara"],"minutes":[1]}}
+    {"at":"2026-12-06T15:01:14.581Z","action":"add","id":27,"after":{"date":"2026-12-05","players":["Lara"],"minutes":[1]}},
+    {"at":"2026-12-06T15:03:14.383Z","action":"edit","id":2,"before":{"date":"2026-11-10","players":["Lara","Coşkun","Aslı","Altay"],"minutes":[360,326,300,210]},"after":{"date":"2026-11-10","players":["Lara","Aslı","Altay"],"minutes":[360,300,210]}}
   ]
 }
