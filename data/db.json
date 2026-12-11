@@ -37,7 +37,8 @@
     {"id":27,"date":"2026-12-05","players":["Lara"],"minutes":[1]},
     {"id":28,"date":"2026-12-07","players":["Aslı"],"minutes":[1]},
     {"id":29,"date":"2026-12-08","players":["Aslı"],"minutes":[1]},
-    {"id":30,"date":"2026-12-10","players":["Orhan"],"minutes":[1]}
+    {"id":30,"date":"2026-12-10","players":["Orhan"],"minutes":[1]},
+    {"id":31,"date":"2026-12-09","players":["Lara"],"minutes":[1]}
   ],
   "log": [
     {"at":"2026-11-10T12:20:56.845Z","action":"player-add","after":{"name":"Altay","nick":""}},
@@ -92,6 +93,7 @@
     {"at":"2026-12-06T15:05:08.977Z","action":"player-delete","before":{"name":"Coşkun","nick":""}},
     {"at":"2026-12-09T15:42:16.611Z","action":"add","id":28,"after":{"date":"2026-12-07","players":["Aslı"],"minutes":[1]}},
     {"at":"2026-12-09T15:42:27.157Z","action":"add","id":29,"after":{"date":"2026-12-08","players":["Aslı"],"minutes":[1]}},
-    {"at":"2026-12-11T15:05:38.950Z","action":"add","id":30,"after":{"date":"2026-12-10","players":["Orhan"],"minutes":[1]}}
+    {"at":"2026-12-11T15:05:38.950Z","action":"add","id":30,"after":{"date":"2026-12-10","players":["Orhan"],"minutes":[1]}},
+    {"at":"2026-12-11T15:05:50.026Z","action":"add","id":31,"after":{"date":"2026-12-09","players":["Lara"],"minutes":[1]}}
   ]
 }
